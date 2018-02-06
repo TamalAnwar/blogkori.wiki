@@ -42,3 +42,8 @@ In version 1.3.4, I have added a theme options page with a field to add Google a
 
 Go to Appearance > Theme Options and enter your Google analytics tracking software code. This will put the code into your site and you will be able to easily track your website visitors without having to install another plugin on edit the theme files.
 
+## Theme colors
+
+Starting from version 1.3.6 you can now change the color scheme to your choice. No more boring blue!
+
+Go to the theme Customizer > Colors and change the Primary theme color which changes the main menu color. The Link color option changes all the link colors of your site and the active menu color.
